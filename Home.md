@@ -1,5 +1,5 @@
 Welcome to the tpn7-alexistuc wiki!
-## EJERCICIO N° 2: 2) Investigue las siguientes características de los controles de Windows:
+## EJERCICIO N° 2: Investigue las siguientes características de los controles de Windows:
 
 **a) ¿Qué es la propiedad TabIndex? ¿Para qué se utiliza?**
 Obtiene o establece el orden de tabulación del control en su contenedor. El orden de tabulación es el orden en el que el usuario mueve el foco de un control a otro presionando la tecla TAB. Cada formulario tiene su propio orden de tabulación. De forma predeterminada, el orden de tabulación es el mismo que el orden en que se crearon los controles. La numeración del orden de tabulación empieza por cero.
